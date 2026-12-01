@@ -1,4 +1,4 @@
-#market=CL,last=84.12,open=84.67
+#market=CL,last=84.31,open=84.67
 market,date,dow,close,poc,vah,val,vol,delta,high,low
 CL,11/18,Mie,81.98,82.32,82.80,81.21,97056,3150,84.04,81.20
 CL,11/19,Jue,83.16,82.86,83.57,82.66,84458,-4234,83.90,82.29
