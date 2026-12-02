@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-02T17:02:33+00:00",
-  "generado": "2026-12-02 18:02:33",
+  "ts": "2026-12-02T17:12:38+00:00",
+  "generado": "2026-12-02 18:12:38",
   "version": "2.1",
   "cambiados": [
     "levels_ES_D.csv",
@@ -52,51 +52,51 @@
     },
     "levels_ES_D.csv": {
       "bytes": 259,
-      "sha": "856a6e9c687e"
+      "sha": "621d5c31fd5a"
     },
     "levels_ES_M.csv": {
       "bytes": 184,
-      "sha": "ab73577cede8"
+      "sha": "bf638d450c2a"
     },
     "levels_ES_Q.csv": {
       "bytes": 184,
-      "sha": "1aab4573036c"
+      "sha": "f204176a852e"
     },
     "levels_ES_RTH.csv": {
       "bytes": 266,
-      "sha": "2ddec1faa076"
+      "sha": "e65bc6e55bc1"
     },
     "levels_ES_W.csv": {
       "bytes": 184,
-      "sha": "2350e2a4e42b"
+      "sha": "1353bdfe2ecf"
     },
     "levels_ES_Y.csv": {
       "bytes": 184,
-      "sha": "61e72fe27ca8"
+      "sha": "e79efc2437d1"
     },
     "levels_GC_D.csv": {
       "bytes": 259,
-      "sha": "edc22ac5a717"
+      "sha": "fa24445465e5"
     },
     "levels_GC_M.csv": {
       "bytes": 184,
-      "sha": "65a465b6d658"
+      "sha": "12a84c4888de"
     },
     "levels_GC_Q.csv": {
       "bytes": 184,
-      "sha": "3c836b9f39e2"
+      "sha": "e76dc50c56e9"
     },
     "levels_GC_RTH.csv": {
       "bytes": 266,
-      "sha": "fede382640bc"
+      "sha": "3a3b90050820"
     },
     "levels_GC_W.csv": {
       "bytes": 184,
-      "sha": "e76294c03aa3"
+      "sha": "72099fa8834d"
     },
     "levels_GC_Y.csv": {
       "bytes": 184,
-      "sha": "9f10f55bcbb4"
+      "sha": "08ee9f133035"
     },
     "levels_NG_D.csv": {
       "bytes": 211,
@@ -120,27 +120,27 @@
     },
     "levels_NQ_D.csv": {
       "bytes": 275,
-      "sha": "0b34854b2908"
+      "sha": "b9159145e2d3"
     },
     "levels_NQ_M.csv": {
       "bytes": 196,
-      "sha": "14529207c23e"
+      "sha": "f81bb9038028"
     },
     "levels_NQ_Q.csv": {
       "bytes": 196,
-      "sha": "72547bf60979"
+      "sha": "29f22db3a400"
     },
     "levels_NQ_RTH.csv": {
       "bytes": 282,
-      "sha": "252f1479bfec"
+      "sha": "6a5e6df744f7"
     },
     "levels_NQ_W.csv": {
       "bytes": 196,
-      "sha": "7166c44dce39"
+      "sha": "403dee71a4b5"
     },
     "levels_NQ_Y.csv": {
       "bytes": 196,
-      "sha": "9fba936089b5"
+      "sha": "a3d5174e4451"
     },
     "levels_RB_D.csv": {
       "bytes": 211,
@@ -195,12 +195,12 @@
       "sha": "ea63651ef586"
     },
     "qban_tpo_ES.csv": {
-      "bytes": 841,
-      "sha": "70677be0d352"
+      "bytes": 842,
+      "sha": "ec5b104a102c"
     },
     "qban_tpo_GC.csv": {
       "bytes": 819,
-      "sha": "a65adbdb1c04"
+      "sha": "eb9ea4e7926b"
     },
     "qban_tpo_NG.csv": {
       "bytes": 582,
@@ -208,7 +208,7 @@
     },
     "qban_tpo_NQ.csv": {
       "bytes": 901,
-      "sha": "054a6f4e78d9"
+      "sha": "b0735ba64626"
     },
     "qban_tpo_RB.csv": {
       "bytes": 633,
