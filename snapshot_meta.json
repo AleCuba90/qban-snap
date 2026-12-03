@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-03T15:15:15+00:00",
-  "generado": "2026-12-03 16:15:15",
+  "ts": "2026-12-03T15:38:10+00:00",
+  "generado": "2026-12-03 16:38:10",
   "version": "2.1",
   "cambiados": [
     "levels_GC_D.csv",
@@ -69,27 +69,27 @@
     },
     "levels_GC_D.csv": {
       "bytes": 259,
-      "sha": "4b4c6f909633"
+      "sha": "15d92ba8cff8"
     },
     "levels_GC_M.csv": {
       "bytes": 184,
-      "sha": "42587e8b6c35"
+      "sha": "c6f12f2e6ffe"
     },
     "levels_GC_Q.csv": {
       "bytes": 184,
-      "sha": "6318eb5b37cd"
+      "sha": "03ee6bb60ab8"
     },
     "levels_GC_RTH.csv": {
       "bytes": 266,
-      "sha": "87ebe9227444"
+      "sha": "e4bfaae596a4"
     },
     "levels_GC_W.csv": {
       "bytes": 184,
-      "sha": "3e0f97a0511d"
+      "sha": "9442965106c5"
     },
     "levels_GC_Y.csv": {
       "bytes": 184,
-      "sha": "571342901987"
+      "sha": "8296a0fd1eec"
     },
     "levels_NG_D.csv": {
       "bytes": 211,
@@ -113,27 +113,27 @@
     },
     "levels_NQ_D.csv": {
       "bytes": 275,
-      "sha": "dd4408c4778d"
+      "sha": "64a297cc6fc2"
     },
     "levels_NQ_M.csv": {
       "bytes": 196,
-      "sha": "315cf0d59832"
+      "sha": "50fd14ada909"
     },
     "levels_NQ_Q.csv": {
       "bytes": 196,
-      "sha": "b8aad1d6f3d5"
+      "sha": "acc6a3c0305b"
     },
     "levels_NQ_RTH.csv": {
       "bytes": 282,
-      "sha": "42228b4dff0a"
+      "sha": "b2f5a0b86296"
     },
     "levels_NQ_W.csv": {
       "bytes": 196,
-      "sha": "584bb358c354"
+      "sha": "ac502fef295b"
     },
     "levels_NQ_Y.csv": {
       "bytes": 196,
-      "sha": "53267ca84db1"
+      "sha": "95ce8aaab8d7"
     },
     "levels_RB_D.csv": {
       "bytes": 211,
@@ -192,8 +192,8 @@
       "sha": "aa1a1ec384b5"
     },
     "qban_tpo_GC.csv": {
-      "bytes": 817,
-      "sha": "6969044b1bda"
+      "bytes": 818,
+      "sha": "dc2e0b8726f4"
     },
     "qban_tpo_NG.csv": {
       "bytes": 582,
@@ -201,7 +201,7 @@
     },
     "qban_tpo_NQ.csv": {
       "bytes": 901,
-      "sha": "1506d7d4a5d3"
+      "sha": "cf4bab1ef13e"
     },
     "qban_tpo_RB.csv": {
       "bytes": 633,
