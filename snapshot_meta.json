@@ -1,6 +1,6 @@
 {
-  "ts": "2026-12-03T13:24:23+00:00",
-  "generado": "2026-12-03 14:24:23",
+  "ts": "2026-12-03T13:34:28+00:00",
+  "generado": "2026-12-03 14:34:28",
   "version": "2.1",
   "cambiados": [
     "levels_GC_D.csv",
@@ -69,27 +69,27 @@
     },
     "levels_GC_D.csv": {
       "bytes": 259,
-      "sha": "ff47ef5b464f"
+      "sha": "6ce2a3c86e54"
     },
     "levels_GC_M.csv": {
       "bytes": 184,
-      "sha": "371db239cc2e"
+      "sha": "243582539949"
     },
     "levels_GC_Q.csv": {
       "bytes": 184,
-      "sha": "3be6911ee71c"
+      "sha": "58818c1f4939"
     },
     "levels_GC_RTH.csv": {
       "bytes": 266,
-      "sha": "581b19388dcc"
+      "sha": "51d9c8ba225f"
     },
     "levels_GC_W.csv": {
       "bytes": 184,
-      "sha": "01585a481dba"
+      "sha": "de6fe322be1d"
     },
     "levels_GC_Y.csv": {
       "bytes": 184,
-      "sha": "3253f2edded7"
+      "sha": "b821e85ccb53"
     },
     "levels_NG_D.csv": {
       "bytes": 211,
@@ -113,27 +113,27 @@
     },
     "levels_NQ_D.csv": {
       "bytes": 275,
-      "sha": "500366d67b3a"
+      "sha": "e6d3b9f7145e"
     },
     "levels_NQ_M.csv": {
       "bytes": 196,
-      "sha": "c6e940d07836"
+      "sha": "2e0bcd8b2f47"
     },
     "levels_NQ_Q.csv": {
       "bytes": 196,
-      "sha": "8849cf9d0bbc"
+      "sha": "baf833ecacc3"
     },
     "levels_NQ_RTH.csv": {
       "bytes": 282,
-      "sha": "8ef193b154b9"
+      "sha": "ee7de88eab1e"
     },
     "levels_NQ_W.csv": {
       "bytes": 196,
-      "sha": "3306f4f7008f"
+      "sha": "2a7855e8c8d4"
     },
     "levels_NQ_Y.csv": {
       "bytes": 196,
-      "sha": "cd12e70894d7"
+      "sha": "4d4065853d68"
     },
     "levels_RB_D.csv": {
       "bytes": 211,
@@ -193,7 +193,7 @@
     },
     "qban_tpo_GC.csv": {
       "bytes": 746,
-      "sha": "1856279db0cd"
+      "sha": "95ef99b8d1dc"
     },
     "qban_tpo_NG.csv": {
       "bytes": 582,
@@ -201,7 +201,7 @@
     },
     "qban_tpo_NQ.csv": {
       "bytes": 822,
-      "sha": "85b0ecb4744f"
+      "sha": "801177edf026"
     },
     "qban_tpo_RB.csv": {
       "bytes": 633,
