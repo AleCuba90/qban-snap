@@ -1,16 +1,8 @@
 {
-  "ts": "2026-12-06T13:59:07+00:00",
-  "generado": "2026-12-06 14:59:07",
+  "ts": "2026-12-06T14:59:11+00:00",
+  "generado": "2026-12-06 15:59:11",
   "version": "2.1",
-  "cambiados": [
-    "levels_ES_D.csv",
-    "levels_ES_M.csv",
-    "levels_ES_Q.csv",
-    "levels_ES_RTH.csv",
-    "levels_ES_W.csv",
-    "levels_ES_Y.csv",
-    "qban_tpo_ES.csv"
-  ],
+  "cambiados": [],
   "archivos": {
     "levels_CL_D.csv": {
       "bytes": 227,
